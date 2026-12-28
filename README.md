@@ -9,7 +9,5 @@ Estudante de Sistemas de Informação na UEMG. Pratico automação e faço servi
 - **Ferramentas** — Git, FFmpeg, APIs REST/JSON, n8n, impressão 3D
 
 ## Projetos em destaque
-- Coletor de anúncios públicos com painel web (Python, Flask, SQLite)
 - Fila de mídia com transcodificação (Python, FFmpeg, SQLite)
 - Watcher de timelapse de impressora 3D (Python, FFmpeg, systemd)
-- Diário de viagens Android (Java, Android Studio)
