@@ -1,4 +1,4 @@
-Estudante de Sistemas de Informação na UEMG. Gosto de automação e de fazer serviço caseiro rodar sozinho: coleta de dados, painéis web, filas de processamento de mídia e integração com APIs.
+Estudante de Sistemas de Informação na UEMG. Pratico automação e faço serviço caseiro rodar sozinho: coleta de dados, painéis web, filas de processamento de mídia e integração com APIs.
 
 ## Linguagens e tecnologias com que lido
 - **Python** — Flask, SQLite, automação, bots, filas e workers
