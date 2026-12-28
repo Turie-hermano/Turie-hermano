@@ -1,5 +1,3 @@
-# Ola, eu sou o Turie
-
 Estudante de Sistemas de Informacao na UEMG. Gosto de automacao e de
 fazer servico caseiro rodar sozinho: coleta de dados, paineis web,
 filas de processamento de midia e integracao com APIs.
