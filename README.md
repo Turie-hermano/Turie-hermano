@@ -1,17 +1,15 @@
-Estudante de Sistemas de Informacao na UEMG. Gosto de automacao e de
-fazer servico caseiro rodar sozinho: coleta de dados, paineis web,
-filas de processamento de midia e integracao com APIs.
+Estudante de Sistemas de Informação na UEMG. Gosto de automação e de fazer serviço caseiro rodar sozinho: coleta de dados, painéis web, filas de processamento de mídia e integração com APIs.
 
 ## Linguagens e tecnologias com que lido
-- **Python** — Flask, SQLite, automacao, bots, filas e workers
+- **Python** — Flask, SQLite, automação, bots, filas e workers
 - **Java / Android** — Android Studio, projetos de disciplina mobile
-- **JavaScript** — basico, leitura e entendimento de codigo
+- **JavaScript** — básico, leitura e entendimento de código
 - **SQL** — MySQL e SQLite, consultas e modelagem simples
-- **Linux** — Debian, Docker, systemd, servidor proprio (homelab)
-- **Ferramentas** — Git, FFmpeg, APIs REST/JSON, n8n, impressao 3D
+- **Linux** — Debian, Docker, systemd, servidor próprio (homelab)
+- **Ferramentas** — Git, FFmpeg, APIs REST/JSON, n8n, impressão 3D
 
 ## Projetos em destaque
-- Coletor de anuncios publicos com painel web (Python, Flask, SQLite)
-- Fila de midia com transcodificacao (Python, FFmpeg, SQLite)
+- Coletor de anúncios públicos com painel web (Python, Flask, SQLite)
+- Fila de mídia com transcodificação (Python, FFmpeg, SQLite)
 - Watcher de timelapse de impressora 3D (Python, FFmpeg, systemd)
-- Diario de viagens Android (Java, Android Studio)
+- Diário de viagens Android (Java, Android Studio)
